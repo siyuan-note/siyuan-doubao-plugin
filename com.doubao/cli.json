@@ -3,19 +3,19 @@
     "siyuan": {
       "install": {
         "win32": [
-          "npm install -g @siyuan-note/cli"
+          "npm install -g @siyuan-note/cli --registry=https://registry.npmjs.org"
         ],
         "darwin": [
-          "npm install -g @siyuan-note/cli"
+          "npm install -g @siyuan-note/cli --registry=https://registry.npmjs.org"
         ],
         "linux": [
-          "npm install -g @siyuan-note/cli"
+          "npm install -g @siyuan-note/cli --registry=https://registry.npmjs.org"
         ],
         "default": [
-          "npm install -g @siyuan-note/cli"
+          "npm install -g @siyuan-note/cli --registry=https://registry.npmjs.org"
         ]
       },
-      "status": {
+      "versionCheck": {
         "win32": [
           "siyuan --version"
         ],
@@ -28,8 +28,7 @@
         "default": [
           "siyuan --version"
         ]
-      },
-      "statusMatchRegex": "siyuan version \\d+\\.\\d+\\.\\d+"
+      }
     }
   }
 }

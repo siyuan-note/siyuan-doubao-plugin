@@ -9,6 +9,7 @@
 - 构建校验改为检查 CLI 清单、禁止 MCP 与静态凭据残留；自检改为复现 CLI 三步检查
 - README 写明 `@siyuan-note/cli` npm 包装包是公开上架的前置条件；该包已发布（latest 0.1.1），插件已提交审核
 - 补充 `privacyPolicyUrl`，指向思源官方隐私政策 `https://b3log.org/siyuan/privacy.html`，满足平台提交校验
+- 按审核反馈修正 CLI 配置：安装命令显式使用 npm 官方源，避免镜像失效导致安装失败；按新版规范改用 `versionCheck` 声明版本检查，移除无需鉴权的 `status` / `statusMatchRegex`
 
 ## 1.0.0 — 2026-11-25
 

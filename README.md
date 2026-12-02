@@ -16,13 +16,13 @@ siyuan/
 │   └── references/tools.md      # CLI 命令清单与输出陷阱
 ├── com.doubao/
 │   ├── assets/plugin-icon.png   # 插件图标
-│   └── cli.json                 # CLI 连接器：install / status / statusMatchRegex
+│   └── cli.json                 # CLI 连接器：install / versionCheck
 └── scripts/
     ├── build.py                 # 校验并打包到 dist/
     └── smoke_test.py            # 零依赖的 CLI 自检
 ```
 
-`cli.json` 声明一个连接器 `siyuan`，安装命令为 `npm install -g @siyuan-note/cli`，状态命令为 `siyuan --version`，匹配正则 `siyuan version \d+\.\d+\.\d+`。连接器不声明 `auth`：思源内核 CLI 不需要任何凭据。
+`cli.json` 声明一个连接器 `siyuan`，安装命令为 `npm install -g @siyuan-note/cli --registry=https://registry.npmjs.org`，版本检查命令为 `siyuan --version`。连接器不声明 `auth` / `status`：思源内核 CLI 不需要任何凭据。
 
 ## 使用前提
 

@@ -244,7 +244,10 @@ def check_cli_json(report: Report) -> None:
                                 f"command on Linux, got {cmd!r}"
                             )
 
-        for field in ("auth", "status"):
+        if not config.get("versionCheck"):
+            report.error(f"CLI connector {name!r} must declare a non-empty versionCheck object")
+
+        for field in ("auth", "status", "versionCheck"):
             value = config.get(field)
             if value is None:
                 continue
